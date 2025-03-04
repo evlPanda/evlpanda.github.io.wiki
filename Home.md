@@ -1,1 +1,1 @@
-Private (?) PeopleSoft Wiki.
+A PeopleSoft Wiki.
