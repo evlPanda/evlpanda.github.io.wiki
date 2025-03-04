@@ -1,1 +1,1 @@
-"Write something cool" - me
+"Write something cool here" - me
