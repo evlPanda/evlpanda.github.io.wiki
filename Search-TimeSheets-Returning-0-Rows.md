@@ -1,4 +1,4 @@
-If the employee is only recently setup in _Maintain Time Reporter_ they need to be added to a Group:
+If the employee is only recently setup in _Maintain Time Reporter_ they need to be added to a Dynamic Group:
 
 _Set Up HCM > Security > Time and Labour Security > Refresh Dynamic Group_
 
