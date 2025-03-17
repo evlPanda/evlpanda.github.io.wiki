@@ -1,6 +1,6 @@
 The below wraps up the method to take a user to a component that is inside a Navigation Collection.
 
-'''
+```
 class Navigator
    method goToNavigationCollectionItem(&navigationCollectionName As string, &linkName As string, &newWindow As boolean);
 end-class;
@@ -34,4 +34,4 @@ method goToNavigationCollectionItem
       ViewURLTop(&url)
    End-If
 end-method;
-'''
+```
