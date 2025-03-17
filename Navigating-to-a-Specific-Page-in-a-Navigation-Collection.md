@@ -17,6 +17,7 @@ end-class;
    &Navigator = create XX_UTILITIES:Navigation:Navigator();
    &Navigator.goToNavigationCollectionItem("XX_ABSENCE_SELF_SERVICE_DFA", "XX_S201703301618254966887417", true);
 */
+
 method goToNavigationCollectionItem
    /+ &navigationCollectionName as String, +/
    /+ &linkName as String, +/
